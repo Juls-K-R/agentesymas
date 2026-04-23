@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyCaret / CatBoost runtime artifacts
+catboost_info/
+logs.log
+
+# OS
+.DS_Store
+Thumbs.db

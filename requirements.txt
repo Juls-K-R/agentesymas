@@ -1,0 +1,13 @@
+# Core ML Library
+pycaret>=3.3.0
+
+# Critical for Python 3.11 compatibility
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.2.2
+
+# The 'full' tag includes XGBoost, LightGBM, and CatBoost
+pycaret[full]>=3.3.0
+
+# Corrected name for the dashboarding tool
+explainerdashboard>=0.4.0
